@@ -1,6 +1,5 @@
 # OpenStreetMap Quality Analysis Tools 
-![OQ_Analysis](../img/OQi_132.png)
-<img align="right" width="132" height="132" src="img/OQi_132.png">
+<img align="right" width="132" height="132" src="../tree/master/img/OQi_132.png">
 
 PostgreSQL-PostGIS functions for OpenStreetMap Data Analysis - Transformation
 
