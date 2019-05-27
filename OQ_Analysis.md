@@ -1,0 +1,25 @@
+# OpenStreetMap Quality Analysis Tools 
+![OQ_Analysis](../img/OQi_132.png)
+<img align="right" width="132" height="132" src="img/OQi_132.png">
+
+PostgreSQL-PostGIS functions for OpenStreetMap Data Analysis - Transformation
+
+- [Building Analysis](../tree/master/sql/Analysis) Classify buildings (ie. orthogonal, irregular) and determines topological errors
+- [Orthogonal Transformation Functions](../tree/master/sql/Orthogonal) Polygons Orthogonal transformations (Preliminary resuls)
+- [OQ_sample_data.sql](../tree/master/sql/test/OQ_Sample_Data.sql) provides the postgis sample tables
+- [OQ_Tests.sql](../tree/master/sql/test/OQ_Tests.sql) contains tests and example of Orthogonalisation, GeoJSON outputs.
+- [GeoJson sample results](../tree/master/sql/test/geojson) to View Polygon geometries
+- [Documentation](../tree/master/docs)
+
+This Preliminary version of the Orthogonal function assures Way segments Rotation with ST_Rotation for Orthogonal transformation. More work needs to be done to avoid overlaps and assure more coherance with adjacent polygons. A function to merge adjacent buildings is available.  To first correct these contour angles migth be part of the solution for more coherence in dense urban areas.  We also investigate the possibility to integrate the POSTGIS Topological functions to assure this coherene with other objects in the vicinnity while keeping reference of individual nodes that are edited.
+
+JSON functions described in [Test.sql](../tree/master/sql/test/OQ_Tests.sql) let's produce rapidly Geojson files. PgAdmin4 Result Window with the Geometry Viewer, let's also look rapidly at geometries in the output report while processing the data.
+
+
+------------------------------------------------------------------------------------------------
+
+The prerequisite to use the SQL scripts presented in this repository is to install a PostgreSQL / PostGIS database with the Osmosis PgSnapshot Database and import an OSM file into a PostgreSQL schema (See [PostGIS OSM Database with Osmosis PgSnapshot Schema](../tree/master/docs/PostGIS%20OSM%20Database%20with%20Osmosis%20PgSnapshot%20Schema.md)).
+You also need to load and compile the various functions in the sql folder before running analysis.
+
+------------------------------------------------------------------------------------------------
+
