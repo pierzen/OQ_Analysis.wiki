@@ -1,6 +1,7 @@
-# OpenStreetMap Quality Analysis Tools 
+# About OpenStreetMap Quality Analysis Tools 
 <img align="right" width="132" height="132" src="../../tree/master/sql/img/OQi_132.png">
-PostgreSQL-PostGIS functions for OpenStreetMap Data Analysis - Transformation
+
+OQ_Analysis is free and OpenSource Project (GNU General Public License v3.0) for OpenStreetMap Analysis and data tranformation. PostgreSQL-PostGIS functions are available for various analysis, transformation and visualization tasks.
 
 - [Building Analysis](../tree/master/sql/Analysis) Classify buildings (ie. orthogonal, irregular) and determines topological errors
 - [Orthogonal Transformation Functions](../tree/master/sql/Orthogonal) Polygons Orthogonal transformations (Preliminary resuls)
