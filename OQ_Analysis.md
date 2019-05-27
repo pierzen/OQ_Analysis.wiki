@@ -1,6 +1,5 @@
 # OpenStreetMap Quality Analysis Tools 
-<img align="right" width="132" height="132" src="../tree/master/img/OQi_132.png">
-
+<img align="right" width="132" height="132" src="../../tree/master/sql/img/OQi_132.png">
 PostgreSQL-PostGIS functions for OpenStreetMap Data Analysis - Transformation
 
 - [Building Analysis](../tree/master/sql/Analysis) Classify buildings (ie. orthogonal, irregular) and determines topological errors
