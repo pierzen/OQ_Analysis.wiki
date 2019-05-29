@@ -1,4 +1,4 @@
-# About OpenStreetMap Quality Analysis Tools 
+# OQ_Analysis - OpenStreetMap Quality Analysis Tool 
 <img align="right" width="132" height="132" src="../../tree/master/sql/img/OQi_132.png">
 
 OQ_Analysis is free and OpenSource Project (GNU General Public License v3.0) for OpenStreetMap Analysis and data tranformation. PostgreSQL-PostGIS functions are available for various analysis, transformation and visualization tasks.
