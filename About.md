@@ -1,5 +1,5 @@
 # OQ_Analysis - OpenStreetMap Quality Analysis Tool 
-<img align="right" width="132" height="132" src="../../tree/master/sql/img/OQi_132.png">
+<img align="right" width="132" height="132" src="../tree/master/sql/img/OQi_132.png">
 
 OQ_Analysis is free and OpenSource Project (GNU General Public License v3.0) for OpenStreetMap Analysis and data tranformation. PostgreSQL-PostGIS functions are available for various analysis, transformation and visualization tasks.
 
@@ -18,6 +18,6 @@ This Preliminary version of the Orthogonal function assures Way segments Rotatio
 
 ------------------------------------------------------------------------------------------------
 
-Prerequisites : See the [Installation page](../tree/master/docs/PostGIS%20OSM%20Database%20with%20Osmosis%20PgSnapshot%20Schema.md).
+Prerequisites : See the [Installation page](../tree/master/docs/Installation.md).
 
 ------------------------------------------------------------------------------------------------
